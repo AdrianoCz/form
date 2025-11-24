@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Zalando+Sans+Expanded:ital,wght@0,200..900;1,200..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+}
+:root{
+    --border-color: #FF710B;
+    --gen-background: rgb(207, 207, 207);
+    font-size: 62.75%;
+}
+img[src*="logo"]{
+    height: clamp(4rem, 6vh, 5rem);
+    font-size: 62.5%;
+}
+nav{
+    position: sticky;
+    top: 0;
+    border-bottom: 0.2rem solid var(--border-color) ;
+    background-color: var(--gen-background);
+    display: flex;
+    padding: 2px 0;
+    align-items: center;
+    justify-content: space-between;
+    height: clamp(5rem, 7vh, 7rem) ;
+}
+nav div:first-child{
+    padding-left: 2rem;
+}
+nav div:last-child{
+    padding-right: 2rem;
+}
+nav div{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+nav ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+nav li{
+    list-style: none;
+    display: inline;
+    font-size: clamp(1rem, 3vw, 2rem);
+    font-family: "Zalando sans expanded";
+    color: #333;
+    padding: 0 0.7rem;
+    justify-self: center;
+    text-align: center;
+    white-space: nowrap;
+}
+nav li:last-child{
+    padding-right: clamp(0.3rem, 1vw, 0.7rem);
+}
+nav a{
+    color: inherit;
+    text-decoration: none;
+
+}
+nav a:hover {
+    text-decoration: underline var(--border-color);
+}
+
+body{
+    min-height: 100vh;
+    background-color: rgb(30, 31, 36);
+}
+#menu{
+    height: clamp(2rem, 4vh, 2.5rem);
+    padding: 1px;
+    border: 2px solid rgba(0, 0, 0, 0.123);
+    border-radius: 5px;
+    stroke: #333;
+    transition: all 0.2s;
+}
+#menu:hover{
+    stroke: var(--border-color);
+}
