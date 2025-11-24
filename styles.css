@@ -5,7 +5,8 @@
 }
 :root{
     --border-color: #FF710B;
-    --gen-background: rgb(207, 207, 207);
+    --gen-background: #d0d5db;
+    --def-shadow: ;
     font-size: 62.75%;
 }
 img[src*="logo"]{
@@ -21,7 +22,7 @@ nav{
     padding: 2px 0;
     align-items: center;
     justify-content: space-between;
-    height: clamp(5rem, 8vh, 7rem) ;
+    height: 5rem;
 }
 nav img:first-child{
     padding-left: 2rem;
@@ -44,7 +45,7 @@ nav li{
     list-style: none;
     display: inline;
     font-size: clamp(1rem, 3vw, 2rem);
-    font-family: "Zalando sans expanded";
+    font-family: "Zalando sans expanded", Arial, Helvetica, sans-serif;
     color: #333;
     padding: 0 0.7rem;
     justify-self: center;
@@ -68,7 +69,7 @@ body{
     background-color: rgb(30, 31, 36);
 }
 #menu{
-    height: 40%;
+    height: 50%;
     padding: 1px;
     border: 2px solid rgba(0, 0, 0, 0.123);
     border-radius: 5px;
@@ -79,5 +80,19 @@ body{
     stroke: var(--border-color);
 }
 main{
-    margin: clamp();
+    margin: 10vh 0;
+    display: flex;
+    justify-content: center;
+    font-size: 1.5rem;
+}
+form{
+    width: clamp(40ch, 80vw, 80ch);
+    background-color: var(--gen-background);
+    border: 3px solid var(--border-color);
+    padding: 1rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 0 2rem -0.5rem black;
+}
+fieldset{
+    border: none
 }
