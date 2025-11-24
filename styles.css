@@ -9,7 +9,7 @@
     font-size: 62.75%;
 }
 img[src*="logo"]{
-    height: clamp(4rem, 6vh, 5rem);
+    height: 80%;
     font-size: 62.5%;
 }
 nav{
@@ -21,9 +21,9 @@ nav{
     padding: 2px 0;
     align-items: center;
     justify-content: space-between;
-    height: clamp(5rem, 7vh, 7rem) ;
+    height: clamp(5rem, 8vh, 7rem) ;
 }
-nav div:first-child{
+nav img:first-child{
     padding-left: 2rem;
 }
 nav div:last-child{
@@ -33,6 +33,7 @@ nav div{
     display: flex;
     align-items: center;
     gap: 10px;
+    height: 100%;
 }
 nav ul{
     display: flex;
@@ -67,7 +68,7 @@ body{
     background-color: rgb(30, 31, 36);
 }
 #menu{
-    height: clamp(2rem, 4vh, 2.5rem);
+    height: 40%;
     padding: 1px;
     border: 2px solid rgba(0, 0, 0, 0.123);
     border-radius: 5px;
@@ -76,4 +77,7 @@ body{
 }
 #menu:hover{
     stroke: var(--border-color);
+}
+main{
+    margin: clamp();
 }
