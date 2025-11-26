@@ -47,38 +47,53 @@
         <img src="mgzinelogo.svg" alt="" srcset="" />
         <hr />
         <section>
-          <fieldset>
+          <fieldset class="info">
             <legend>Account info</legend>
             <div>
-            <label class="required username" for="username">USERNAME</label>
-            <input id="username" required type="text" />
+              <label class="required username" for="username">USERNAME</label>
+              <input id="username" required type="text" />
             </div>
-                        <div>
-            <label class="required password" for="name">PASSWORD</label>
-            <input id="username" required type="password" />
+            <div>
+              <label class="required password" for="password">PASSWORD</label>
+              <input id="password" name="password" required type="password" />
             </div>
           </fieldset>
         </section>
-                  <section>
-          <fieldset>
+        <section>
+          <fieldset class="info">
             <legend>Personal info</legend>
             <div>
-            <label class="required email" for="email">E-MAIL</label>
-            <input id="email" required type="email" />
-            </div>
-                        <div>
-            <label class="required birth" for="birth">BIRTH DATE</label>
-            <input id="birth" required type="date" />
+              <label class="required email" for="email">E-MAIL</label>
+              <input id="email" name="email" required type="email" />
             </div>
             <div>
-            <label class="name" for="birth">NAME</label>
-            <input id="name" type="text" />
+              <label class="required birth" for="birth">BIRTH DATE</label>
+              <input id="birth" name="birth" required type="date" />
             </div>
             <div>
-            <label class="tel" for="tel">TEL. NUMBER</label>
-            <input id="tel" type="tel" />
+              <label class="name" for="birth">NAME</label>
+              <input id="name" name="name" type="text" />
+            </div>
+            <div>
+              <label class="tel" for="tel">TEL. NUMBER</label>
+              <input id="tel" name="tel" type="tel" />
             </div>
           </fieldset>
+        </section>
+        <section>
+          <fieldset id="terms">
+            <div>
+              <input required type="checkbox" name="tc" id="tc" />
+              <label for="tc">I accept the terms and conditions.</label>
+            </div>
+            <div>
+              <input type="checkbox" name="newsLetter" id="newsLetter" />
+              <label for="newsLetter"
+                >I want to receive GZ newsLetter on my e-mail.</label
+              >
+            </div>
+          </fieldset>
+          <button type="submit">SIGN UP</button>
         </section>
       </form>
     </main>
