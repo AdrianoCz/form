@@ -1,98 +1,188 @@
-@import url('https://fonts.googleapis.com/css2?family=Zalando+Sans+Expanded:ital,wght@0,200..900;1,200..900&display=swap');
-*{
-    margin: 0;
-    padding: 0;
+@import url("https://fonts.googleapis.com/css2?family=Zalando+Sans+Expanded:ital,wght@0,200..900;1,200..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
 }
-:root{
-    --border-color: #FF710B;
-    --gen-background: #d0d5db;
-    --def-shadow: ;
-    font-size: 62.75%;
+:root {
+  --border-color: #ff710b;
+  --gen-background: #d0d5db;
+  --heading-font: "Zalando sans expanded", Arial, Helvetica, sans-serif;
+  font-size: 62.75%;
 }
-img[src*="logo"]{
-    height: 80%;
-    font-size: 62.5%;
+img[src="logo.svg"] {
+  height: 80%;
+  font-size: 62.5%;
 }
-nav{
-    position: sticky;
-    top: 0;
-    border-bottom: 0.2rem solid var(--border-color) ;
-    background-color: var(--gen-background);
-    display: flex;
-    padding: 2px 0;
-    align-items: center;
-    justify-content: space-between;
-    height: 5rem;
+nav {
+  position: sticky;
+  top: 0;
+  border-bottom: 0.2rem solid var(--border-color);
+  background-color: var(--gen-background);
+  display: flex;
+  padding: 2px 0;
+  align-items: center;
+  justify-content: space-between;
+  height: 5rem;
 }
-nav img:first-child{
-    padding-left: 2rem;
+nav img:first-child {
+  padding-left: 2rem;
 }
-nav div:last-child{
-    padding-right: 2rem;
+nav div:last-child {
+  padding-right: 2rem;
 }
-nav div{
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    height: 100%;
+nav div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 100%;
 }
-nav ul{
-    display: flex;
-    justify-content: center;
-    align-items: center;
+nav ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
-nav li{
-    list-style: none;
-    display: inline;
-    font-size: clamp(1rem, 3vw, 2rem);
-    font-family: "Zalando sans expanded", Arial, Helvetica, sans-serif;
-    color: #333;
-    padding: 0 0.7rem;
-    justify-self: center;
-    text-align: center;
-    white-space: nowrap;
+nav li {
+  list-style: none;
+  display: inline;
+  font-size: clamp(1rem, 3vw, 2rem);
+  font-family: var(--heading-font);
+  color: #333;
+  padding: 0 0.7rem;
+  justify-self: center;
+  text-align: center;
+  white-space: nowrap;
 }
-nav li:last-child{
-    padding-right: clamp(0.3rem, 1vw, 0.7rem);
+nav li:last-child {
+  padding-right: clamp(0.3rem, 1vw, 0.7rem);
 }
-nav a{
-    color: inherit;
-    text-decoration: none;
-
+nav a {
+  color: inherit;
+  text-decoration: none;
 }
 nav a:hover {
-    text-decoration: underline var(--border-color);
+  text-decoration: underline 0.2rem var(--border-color);
 }
 
-body{
-    min-height: 100vh;
-    background-color: rgb(30, 31, 36);
+body {
+  min-height: 100vh;
+  background-color: rgb(30, 31, 36);
 }
-#menu{
-    height: 50%;
-    padding: 1px;
-    border: 2px solid rgba(0, 0, 0, 0.123);
-    border-radius: 5px;
-    stroke: #333;
-    transition: all 0.2s;
+#menu {
+  height: 50%;
+  padding: 1px;
+  border: 2px solid rgba(0, 0, 0, 0.123);
+  border-radius: 5px;
+  stroke: #333;
+  transition: all 0.2s;
 }
-#menu:hover{
-    stroke: var(--border-color);
+#menu:hover {
+  stroke: var(--border-color);
 }
-main{
-    margin: 10vh 0;
-    display: flex;
-    justify-content: center;
-    font-size: 1.5rem;
+main {
+  margin: 10vh 0;
+  display: flex;
+  justify-content: center;
+  font-size: 1.5rem;
 }
-form{
-    width: clamp(40ch, 80vw, 80ch);
-    background-color: var(--gen-background);
-    border: 3px solid var(--border-color);
-    padding: 1rem;
-    border-radius: 0.5rem;
-    box-shadow: 0 0 2rem -0.5rem black;
+form {
+  width: clamp(40ch, 80vw, 60ch);
+  background-color: var(--gen-background);
+  border: 3px solid var(--border-color);
+  padding: 1rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 0 2rem -0.5rem black;
+  font-family: "Montserrat", Arial, Helvetica, sans-serif;
+  font-size: clamp(0.7rem, 2vw, 1.3rem);
 }
-fieldset{
-    border: none
+fieldset {
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  border-radius: 0.5rem;
+}
+fieldset label {
+  position: relative;
+  letter-spacing: -0.01rem;
+  font-weight: 700;
+  color: #333;
+  font-size: 1.8em;
+}
+fieldset div {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+
+  flex-direction: column;
+  align-items: center;
+}
+form * {
+  margin: 0.7rem 0px;
+}
+legend,
+h1 {
+  font-family: var(--heading-font);
+  text-align: center;
+  font-weight: 600;
+  color: #333;
+}
+legend {
+  font-size: 2rem;
+  padding: 0 1rem;
+}
+
+h1 {
+  font-size: 3.5em;
+}
+hr {
+  border: 0.5px solid rgba(0, 0, 0, 0.2);
+  margin: 0 22%;
+}
+img[src="mgzinelogo.svg"] {
+  width: 50%;
+  text-align: center;
+  margin: 0.7rem 25%;
+}
+
+input[type="text"]:invalid, input[type="password"]:invalid {
+  border-color: var(--border-color);
+}
+input[type="text"],
+input[type="password"] {
+  border: 1px solid #a6aaaf;
+  border-radius: 5rem;
+  width: 70%;
+  height: 3.5rem;
+  padding: 0 1ch;
+  font-weight: 600;
+  font-family: "montserrat";
+  font-size: 1.6rem;
+  transition: all 0.2s ease-in-out;
+  color: #333;
+}
+input:focus {
+  outline: none;
+  color: black;
+  border-color: #575757;
+}
+input:required{
+
+}
+.username::before,
+.password::before {
+  background-size: 0.7em 0.7em;
+  display: inline-block;
+  width: 0.7em;
+  height: 0.7em;
+  margin-right: 0.4rem;
+  content: "";
+}
+.username::after,
+.password::after {
+  content: " *";
+  color: var(--border-color);
+}
+.username::before {
+  background-image: url(user.svg);
+}
+.password::before {
+  background-image: url(key.svg);
 }
